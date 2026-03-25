@@ -1,0 +1,11 @@
+{
+  "buildCommand": "npm run build",
+  "framework": "nextjs",
+  "regions": ["icn1"],
+  "crons": [
+    {
+      "path": "/api/sync/bizinfo?secret=onestop-sync-secret-2026&sync=true",
+      "schedule": "0 9 * * *"
+    }
+  ]
+}
